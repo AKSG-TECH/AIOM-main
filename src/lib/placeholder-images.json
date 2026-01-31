@@ -1,0 +1,76 @@
+{
+  "placeholderImages": [
+    {
+      "id": "post-1",
+      "description": "A creative winter portrait of a young man.",
+      "imageUrl": "https://images.unsplash.com/photo-1764773967148-7eb641ed7b12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3aW50ZXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njk1OTk3MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "winter portrait"
+    },
+    {
+      "id": "post-2",
+      "description": "Stylish man in black posing against a stone wall",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTepInKnc7PxGvjRQ6CmeFjtNoFFviYNqnJEiVDdjYmw7mh38IweMfeIMT7tkMcoY5rLWo-uhhYfDJx1wqJ0feg-cpcUry1NguQpG7FCXzn3NOtGL3n95ptW66ffm8VwFk763c1xlsG6i5MG7ZR0qQ2S9dSjt81JbMqW8rIjvg-MPGo0LMZIQlwH40KYVS/s2752/1000378625.png",
+      "imageHint": "man posing"
+    },
+    {
+      "id": "post-3",
+      "description": "A neon-lit street in a futuristic city.",
+      "imageUrl": "https://images.unsplash.com/photo-1617121346253-43ef95179ac9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaXR5JTIwc3RyZWV0fGVufDB8fHx8MTc2OTUwMDk2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city street"
+    },
+    {
+      "id": "post-4",
+      "description": "A young boy in a superhero costume looking at the city.",
+      "imageUrl": "https://images.unsplash.com/photo-1628273461105-103d8e5ae63c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxib3klMjBzdXBlcmhlcm98ZW58MHx8fHwxNzY5NjA1MzU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "boy superhero"
+    },
+    {
+      "id": "post-5",
+      "description": "Boy playing guitar in his room.",
+      "imageUrl": "https://images.unsplash.com/photo-1714251643445-e0f856713fc4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxib3klMjBndWl0YXJ8ZW58MHx8fHwxNzY5NjA1MzU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "boy guitar"
+    },
+    {
+      "id": "post-6",
+      "description": "Girl reading a book under a tree in a magical forest.",
+      "imageUrl": "https://images.unsplash.com/photo-1578667343354-26a1de5bfe5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxnaXJsJTIwcmVhZGluZ3xlbnwwfHx8fDE3Njk1NjI0MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "girl reading"
+    },
+    {
+      "id": "post-7",
+      "description": "Girl painting a colorful mural on a brick wall.",
+      "imageUrl": "https://images.unsplash.com/photo-1615339685613-560830231713?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxnaXJsJTIwcGFpbnRpbmd8ZW58MHx8fHwxNzY5NjA1MzU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "girl painting"
+    },
+    {
+      "id": "post-8",
+      "description": "A stylish young boy posing for a photo.",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGqQKU1KFWRRfkxYql8LI8Q5cqgVGWzDv33x-PGQP12ZQ4qBNm2o3ZMFTwA-Q4AxyCKrfNRSGOLpHkhoA4YJOYvje28l1QU1DNKIDzX2-GXnCWO_Gj5As5jEEOy5bxVML_z0dW97Rw-mvGvPSTzwKDFynXLkvT8X2O3AyzLzqY1y6BFLHQJqUGwuDGAqCS/s2752/1000376761.png",
+      "imageHint": "boy posing"
+    },
+    {
+      "id": "post-9",
+      "description": "A stylish young boy posing in a suit.",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtyk91Ds32sH75Rnc3rAhCAdyXQ9h8Vv_CmguDxC8uU76DUo00DUZfGZE9VCkkJlYyQQZWZrWtbuBu7A2qitqAcV1Pye_BBGouGNHOaYycXXusVL-b33Rqjpdt81lrmH7E9ZM37SlP8ICOwYMS-KeLvQ1kv69Kq3mq64odE529ZKAPvYj8MJXUdxEka7Zi/s1376/1000376785.jpg",
+      "imageHint": "boy posing suit"
+    },
+    {
+      "id": "post-10",
+      "description": "Man in Black Leather Jacket Collage Poster",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjM8ohO2c8xzxwV9OaVqKpQW0OErpS39GAQ7GYi3kkKuFyftJBikD0SBlPZ_8wDlFzc3EZFy7G2TQrjxUCYBi4S_rabHg-09lD7tLEeuIKf5U0SApGXD9bjXsAIueUALOdNKvWaMbi0AYlfXGT3NmL4u18VEhjdkNGScoDWRasXquOhhpo9ijSwgfBEE4SB/s1536/1000378561.png",
+      "imageHint": "man poster"
+    },
+    {
+      "id": "post-11",
+      "description": "Girl with headphones in a neon-lit room.",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5uGaw2ah9Hp7VH_mHu34OP8i9t9C0JZdGan7b6cMhSQH7RA4N_xuvfrGoZFgdGodONI9HGnJ9M9E2gMyWQ85z1fYM4M_keTT4oUURvgJm7mEGVUQ_0zzLDhPChqGzU0uUDs0shSZsSPaH9Ow0QZi3lAlnWfd0iGPyvCCdu1li0JxklzQCj8nYNDs7zhRg/s1168/1000378552.jpg",
+      "imageHint": "girl headphones"
+    },
+    {
+      "id": "post-12",
+      "description": "Indian woman in blue gown",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvZ1D5dNUXIcthBFhYpPtAjM_ghamnYTKg0NumOcPTMrhZgj8fk6BJuAgIzm4hhCWAAX8Y_1hEABWXEXrZRVx5FKbruk0_pZxOmrBVAUUNVSdDT5uFHArs7P-BmUWliv23ix7QgXJ-wpiWtLvWcbqYW1zMN79cjV32qQj-DFvqH1DIu2aklW0Uzyi5iE-6/s1168/1000378626.jpg",
+      "imageHint": "woman gown"
+    }
+  ]
+}
